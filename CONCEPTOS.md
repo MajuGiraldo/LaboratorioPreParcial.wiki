@@ -22,5 +22,22 @@
 
 2. ¿Cuáles son las 5 etapas del proceso de desarrollo de software vistas en clase? ¿Cuál es el propósito de cada una de ellas?
 
-RTA/ 
+RTA/ Las 5 etapas del proceso de desarrollo de software son las siguientes:
+
+    1. Requirements: Esta fase responde a la pregunta ¿Qué necesita el cliente?. Su propósito es entender la necesidad del cliente y como un proceso 
+       automatizable puede ser útil para resolver su problema o incluso si es necesario o no construir un nuevo programa automatizable para dicha 
+       situación.
+    2. Analysis: Esta fase responde a la pregunta ¿Qué se necesita construir?. Su propósito es definir un scope (alcance del programa) para implementar 
+       solamente las funcionalidades requeridas en un principio por el cliente para evitar complejidad innecesaria en el programa. Esto también va de la 
+       mano con el budget o presupuesto de dicho programa.
+    3. Design: Esta fase responde a la pregunta ¿Cómo se va a hacer?. Su propósito es identificar que lenguaje de programación que se usará y cuales son 
+       los componentes que tendrá el programa (clases, métodos, accesos, entre otros), en que plataforma correrá el programa y como lo hará, entre muchas 
+       otras preguntas que sirven como parte de un planificador para una posterior implementación, lo cual ahorrara significativamente tiempo, esfuerzo y 
+       dinero. Esto también va de la mano con el schedule u horario.
+    4. Build: Esta fase es conocida como la implementación. Su propósito es como su nombre lo indica, implementar lo diseñado anteriormente directamente 
+       en el código del lenguaje de programación establecido.
+    5. Test: Esta fase responde a la pregunta ¿Se hizo bien?. Su propósito es asegurar que lo que se hizo durante todo el proceso de desarrollo del 
+       programa este correcto y haya sido lo indicado, especialmente el paso 4 de construcción del código. Si los test son aprobados significa que el 
+       programa esta correctamente implementado, de lo contrario, se tiene que revisar de nuevo el código en busca de bugs o errores, repararlos y probar 
+       de nuevo el programa hasta que no hayan errores.
 
